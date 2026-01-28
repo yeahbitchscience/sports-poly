@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# State files
+match_state.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
